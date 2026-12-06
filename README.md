@@ -1,4 +1,3 @@
-```markdown
 # Execução
 
 Requer Node.js e npm.
@@ -45,4 +44,3 @@ npm start
 As contas de demonstração usam a palavra-passe `password`.
 artist1 a artist8;
 venue1 a venue5;
-```
